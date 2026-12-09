@@ -1,0 +1,9 @@
+# Keep private uploaded visitor documents out of version control
+icf-entry-portal/storage/private_uploads/*
+!icf-entry-portal/storage/private_uploads/.htaccess
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

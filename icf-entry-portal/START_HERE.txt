@@ -1,0 +1,23 @@
+ICF ENTRY DATA PORTAL - QUICK START
+
+1. Install XAMPP and start Apache + MySQL.
+2. Copy this complete folder into C:\xampp\htdocs\icf-entry-portal
+3. Open config\config.php and update MySQL username/password if required.
+4. Make sure pdo_mysql, fileinfo, and mbstring are enabled in php.ini.
+5. Open http://localhost/icf-entry-portal/
+6. Click Create Database & Tables.
+7. Create the first Admin account.
+8. Log in as Admin -> Manage Staff -> Create staff accounts.
+9. Staff log in and submit the form at the portal.
+10. Admin logs in and views all submitted records in the Admin Panel.
+
+Staff form fields:
+Name, Phone No, To Where (LHB/SHL/FUR), Place, Purpose of Visit,
+Aadhaar, PAN, Ration Card, Driving Licence, Employee ID, Other Document,
+Other Details, Save Entry, Reset.
+
+Submitted entries are stored in MySQL database icf_entry_portal.
+Uploaded documents are stored in storage/private_uploads and downloadable
+only by an authenticated administrator.
+
+Full instructions: README.md
