@@ -1,0 +1,4 @@
+.git
+.gitignore
+icf-entry-portal/storage/private_uploads/*
+!icf-entry-portal/storage/private_uploads/.htaccess
